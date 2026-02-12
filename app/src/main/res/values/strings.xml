@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">lab1mobile</string>
+    <string name="app_name">Business Card</string>
+    <string name="name">Alexander Kondratyev</string>
+    <string name="picture_description">Android-Logo</string>
+    <string name="phone">Phone</string>
+    <string name="phone_number" translatable="false">+7(963)-063-21-91</string>
+    <string name="email">Email</string>
+    <string name="email_adress" translatable="false">sashakondratyev009@mail.ru</string>
+    <string name="post">Student of group B23–191–3</string>
+    <string name="phone_icon_description">Picture of phone</string>
+    <string name="email_icon_description">Picture of letter</string>
 </resources>
